@@ -19,7 +19,7 @@
     "lint": "backstage-cli package lint"
   },
   "dependencies": {
-    "@backstage-community/plugin-rbac": "2.3.6",
+    "@backstage-community/plugin-rbac": "2.3.7",
     "@backstage/cli": "^0.36.7",
     "@backstage/core-compat-api": "^0.5.16",
     "@backstage/core-components": "^0.18.15",
@@ -43,9 +43,8 @@
     "react-router-dom": "^6.3.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.10.0",
     "@backstage/test-utils": "^1.7.23",
-    "@playwright/test": "1.64.1",
+    "@playwright/test": "1.65.1",
     "@testing-library/dom": "^9.0.0",
     "@testing-library/jest-dom": "^6.0.0",
     "@testing-library/react": "^14.0.0",
